@@ -1,7 +1,4 @@
-# fabs-agent
-Fabien Sanglard's Agent.MD and recommendations for AI, backed up.
-
-As per the article [My agent.md to improve LLM-assisted code quality](https://fabiensanglard.net/agent.md/index.html):
+# [My agent.md to improve LLM-assisted code quality](https://fabiensanglard.net/agent.md/index.html):
 
 The first time I tried to use an LLM to speed up coding was in mid-2025. I was not impressed. I was working on libadbmdns back then, an mDNS implementation in Rust. The code produced would not even compile.
 
